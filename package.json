@@ -46,7 +46,7 @@
     "drills.yml"
   ],
   "dependencies": {
-    "better-sqlite3": "^12.11.1",
+    "better-sqlite3": "^13.2.0",
     "nodemailer": "^10.0.15",
     "yaml": "^2.8.1"
   },
