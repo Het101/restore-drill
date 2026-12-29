@@ -47,7 +47,7 @@
   ],
   "dependencies": {
     "better-sqlite3": "^12.11.1",
-    "nodemailer": "^10.0.15",
+    "nodemailer": "^10.6.10",
     "yaml": "^2.8.1"
   },
   "allowScripts": {
